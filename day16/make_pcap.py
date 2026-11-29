@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Builds lab.pcap: a small, fictional capture of the Day 14 incident (+ a port scan)."""
+# Usage: python3 make_pcap.py
 from scapy.all import Ether, IP, TCP, UDP, DNS, DNSQR, DNSRR, Raw, wrpcap
 import random, logging
 logging.getLogger("scapy.runtime").setLevel(logging.ERROR)

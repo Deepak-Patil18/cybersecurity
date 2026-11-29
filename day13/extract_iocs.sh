@@ -1,4 +1,5 @@
 #!/bin/bash
+# Extracts and refangs indicators found in incident notes.
 # Usage: ./extract_iocs.sh incident_notes.txt
 FILE="${1:-incident_notes.txt}"
 CLEAN=$(sed 's/\[\.\]/./g; s/hxxp/http/g; s/\[@\]/@/g' "$FILE")   # "refang" the text

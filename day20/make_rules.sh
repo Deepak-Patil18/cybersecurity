@@ -1,5 +1,6 @@
 #!/bin/bash
 # Creates the 5 starter detection rules in ./rules
+# Usage: ./make_rules.sh
 mkdir -p rules
 cat > rules/brute_force.yml << 'EOF'
 title: Many failed logons from one source

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Parses an email and reports headers, links, and attachment indicators.
 """Usage: python3 analyze_eml.py phish.eml"""
 import sys, re, hashlib
 from email import policy

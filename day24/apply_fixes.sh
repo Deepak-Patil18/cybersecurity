@@ -1,5 +1,6 @@
 #!/bin/bash
 # Applies the hardening fixes to the SAMPLE files only (never run against real system files)
+# Usage: ./apply_fixes.sh
 cd sample_server
 sed -i 's/^PermitRootLogin.*/PermitRootLogin no/; s/^PasswordAuthentication.*/PasswordAuthentication no/; s/^MaxAuthTries.*/MaxAuthTries 4/; s/^X11Forwarding.*/X11Forwarding no/; s/^ClientAliveInterval.*/ClientAliveInterval 300/' sshd_config
 sed -i 's/^PASS_MAX_DAYS.*/PASS_MAX_DAYS   90/; s/^PASS_MIN_DAYS.*/PASS_MIN_DAYS   1/' login.defs

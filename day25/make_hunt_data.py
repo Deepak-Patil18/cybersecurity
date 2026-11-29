@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Creates web_logs.csv: a fictional day of proxy logs for 6 hosts, with one hidden beacon."""
+# Usage: python3 make_hunt_data.py
 import csv, random
 random.seed(25)
 rows = []   # time_seconds, host, domain, user_agent, bytes_out

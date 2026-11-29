@@ -1,4 +1,6 @@
 #!/bin/bash
+# Builds the root portfolio README from Git-tracked dayNN files.
+# Usage: ./day27/make_portfolio_readme.sh [project-folder]
 ROOT="${1:-$HOME/cyber-bootcamp}"
 OUT="$ROOT/README.md"
 
@@ -6,6 +8,14 @@ OUT="$ROOT/README.md"
   echo "# SOC Analyst Bootcamp — Portfolio"
   echo
   echo "Hands-on work from a 30-day cybersecurity bootcamp. All data is fictional."
+  echo
+  echo "## Featured work"
+  echo
+  echo "- [Day 14 — Incident Report 2001](day14/INCIDENT_REPORT_2001.md)"
+  echo "- [Day 19 — Incident Report 6001](day19/INCIDENT_REPORT_6001.md)"
+  echo "- [Day 20 — Detection rules](day20/rules/)"
+  echo "- [Day 21 — Incident Report 5001](day21/INCIDENT_REPORT_5001.md)"
+  echo "- [Day 23 — Cloud Security Report 7001](day23/CLOUD_REPORT_7001.md)"
   echo
   echo "| Day | Reports and notes | Scripts and tools | Files |"
   echo "|-----|-------------------|-------------------|-------|"

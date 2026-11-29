@@ -1,4 +1,5 @@
 #!/bin/bash
+# Counts failed Windows logon events and reports threshold matches.
 # Usage: ./win_detect.sh win_events.log [threshold]
 LOG="${1:-win_events.log}"
 T="${2:-5}"

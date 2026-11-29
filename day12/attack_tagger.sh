@@ -1,4 +1,5 @@
 #!/bin/bash
+# Tags authentication-log matches with selected MITRE ATT&CK techniques.
 # Usage: ./attack_tagger.sh auth_sample.log
 LOG="${1:-auth_sample.log}"
 tag() {  # $1=pattern  $2=technique ID  $3=name  $4=tactic

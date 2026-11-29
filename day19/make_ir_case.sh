@@ -1,5 +1,6 @@
 #!/bin/bash
 # Creates the evidence files for Case 6001 (fictional compromised Linux web server)
+# Usage: ./make_ir_case.sh
 cat > access.log << 'LOG'
 203.0.113.45 - - [21/Oct/2026:03:10:11 +0000] "GET /index.php HTTP/1.1" 200 5120 "-" "Mozilla/5.0"
 10.0.2.20 - - [21/Oct/2026:03:12:30 +0000] "GET /index.php HTTP/1.1" 200 5120 "-" "Mozilla/5.0"

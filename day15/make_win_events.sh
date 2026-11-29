@@ -1,6 +1,7 @@
 #!/bin/bash
 # Creates win_events.log: simulated Windows Security/System events (pipe-delimited)
 # Fields: 1 time | 2 EventID | 3 Account | 4 LogonType | 5 SourceIP | 6 Details
+# Usage: ./make_win_events.sh
 cat > win_events.log << 'LOG'
 2026-10-20 02:10:01|4625|Administrator|3|203.0.113.45|Unknown user name or bad password
 2026-10-20 02:10:04|4625|Administrator|3|203.0.113.45|Unknown user name or bad password

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Creates two fictional emails: phish.eml and legit.eml"""
+# Usage: python3 make_emails.py
 import base64
 from email.message import EmailMessage
 from email.utils import format_datetime

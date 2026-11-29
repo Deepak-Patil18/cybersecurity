@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Creates alerts.json (6 fictional alerts) and ti.csv (a small local threat-intel list)."""
+# Usage: python3 make_soar_data.py
 import json
 alerts = [
  {"id": "A-101", "rule": "Connection to known C2 IP", "host": "WS-022", "user": "ravi.k", "detail": "10.0.2.45 -> 198.51.100.99:443 every 30s"},

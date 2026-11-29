@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Creates scan_results.csv: a fictional vulnerability-scan export for 10 findings."""
+# Usage: python3 make_scan.py
 rows = [
  # host, ip, role, exposure, criticality(1-5), service, port, cve, cvss, kev, patch, finding
  ("web-01","203.0.113.10","Public website","internet",4,"Apache Log4j",8080,"CVE-2021-44228",10.0,"Y","Y","Log4Shell remote code execution"),

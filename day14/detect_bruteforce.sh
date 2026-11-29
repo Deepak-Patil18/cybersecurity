@@ -1,4 +1,5 @@
 #!/bin/bash
+# Detects repeated failed SSH logins using a configurable threshold.
 # Usage: ./detect_bruteforce.sh auth_sample.log [threshold]
 LOG="${1:-auth_sample.log}"
 THRESHOLD="${2:-5}"

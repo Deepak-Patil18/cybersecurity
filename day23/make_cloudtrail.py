@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Creates cloudtrail.jsonl: fictional AWS CloudTrail-style events (one JSON event per line)."""
+# Usage: python3 make_cloudtrail.py
 import json
 ACCT = "111122223333"
 events = []

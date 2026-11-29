@@ -1,0 +1,10 @@
+{"time": "2026-10-27T08:55:00Z", "EventID": 4624, "Account": "ravi.k", "Host": "WS-022", "LogonType": 2, "SourceIP": "-"}
+{"time": "2026-10-27T09:05:12Z", "EventID": 4688, "Account": "ravi.k", "Host": "WS-022", "CommandLine": "Salary_Revision.pdf.scr", "ParentImage": "C:\\Program Files\\Microsoft Office\\OUTLOOK.EXE"}
+{"time": "2026-10-27T09:05:40Z", "EventID": 4688, "Account": "ravi.k", "Host": "WS-022", "CommandLine": "powershell -nop -w hidden -enc SQBFAFgA", "ParentImage": "C:\\Users\\ravi.k\\AppData\\Local\\Temp\\Salary_Revision.pdf.scr"}
+{"time": "2026-10-27T09:06:10Z", "EventID": 4698, "Account": "ravi.k", "Host": "WS-022", "TaskName": "\\OneDriveSync", "TaskPath": "C:\\Users\\ravi.k\\AppData\\Roaming\\upd.exe"}
+{"time": "2026-10-27T09:08:30Z", "EventID": 4688, "Account": "ravi.k", "Host": "WS-022", "CommandLine": "net group \"Domain Admins\" /domain", "ParentImage": "C:\\Windows\\System32\\cmd.exe"}
+{"time": "2026-10-27T09:15:02Z", "EventID": 4648, "Account": "ravi.k", "Host": "WS-022", "TargetUser": "svc_backup", "TargetServer": "FS-01"}
+{"time": "2026-10-27T09:15:10Z", "EventID": 4624, "Account": "svc_backup", "Host": "FS-01", "LogonType": 3, "SourceIP": "10.0.2.45"}
+{"time": "2026-10-27T09:16:30Z", "EventID": 4688, "Account": "svc_backup", "Host": "FS-01", "CommandLine": "robocopy \\\\FS-01\\HR$ C:\\Users\\Public\\x /E", "ParentImage": "C:\\Windows\\System32\\cmd.exe"}
+{"time": "2026-10-27T09:18:45Z", "EventID": 4688, "Account": "svc_backup", "Host": "FS-01", "CommandLine": "7z.exe a -p[REDACTED] C:\\Users\\Public\\hr.7z C:\\Users\\Public\\x", "ParentImage": "C:\\Windows\\System32\\cmd.exe"}
+{"time": "2026-10-27T09:40:00Z", "EventID": 4624, "Account": "alice", "Host": "WS-010", "LogonType": 2, "SourceIP": "-"}

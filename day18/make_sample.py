@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Creates sample.bin: a HARMLESS, fictional 'malware-like' file for static-analysis practice.
 It only contains text and random bytes. It cannot run."""
+# Usage: python3 make_sample.py
 import random
 random.seed(11)
  

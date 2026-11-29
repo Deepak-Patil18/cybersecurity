@@ -1,5 +1,6 @@
 #!/bin/bash
 # Creates a deliberately WEAK sample server configuration in ./sample_server (fictional)
+# Usage: ./make_configs.sh
 mkdir -p sample_server && cd sample_server
 cat > sshd_config << 'EOF'
 Port 22

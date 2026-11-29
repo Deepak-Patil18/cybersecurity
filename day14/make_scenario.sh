@@ -1,5 +1,6 @@
 #!/bin/bash
 # Creates the Project 2 evidence files in the current folder.
+# Usage: ./make_scenario.sh
 cat > proxy.log << 'LOG'
 Oct 19 08:55:10 proxy 10.0.2.20 GET https://news.example/ 200 18230
 Oct 19 09:02:41 proxy 10.0.2.20 GET https://mail.company.example/inbox 200 9120

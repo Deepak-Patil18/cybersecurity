@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Creates events.jsonl: fictional Windows events in JSON (one event per line)."""
+# Usage: python3 make_events.py
 import json
 ev = []
 def add(t, eid, acct="-", host="WIN-SRV01", **kw):

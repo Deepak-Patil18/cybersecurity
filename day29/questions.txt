@@ -1,0 +1,20 @@
+What happens when you type a URL into a browser and press Enter?
+What is the difference between TCP and UDP, and which does DNS normally use?
+What is the difference between a hash, encryption and encoding?
+How would you investigate an alert for 50 failed logons followed by a success?
+What are SPF, DKIM and DMARC?
+What is the difference between a false positive and a false negative?
+Walk me through the six triage steps you use on an alert.
+What is MITRE ATT&CK and how does a SOC use it?
+How do you detect beaconing in network logs?
+What is the Cyber Kill Chain and how do you break it?
+What would you do first on a server you suspect is compromised?
+Explain the Pyramid of Pain.
+What is the difference between an IDS and an IPS?
+What is a YARA rule and why is it better than a hash?
+How would you investigate a phishing email that 3 users clicked?
+What is logon type 10 and why does it matter?
+What is the difference between CVSS and risk? How do you prioritize vulnerabilities?
+What is chain of custody?
+How do you investigate a leaked cloud access key?
+Describe a time you solved a hard problem and what you learned.

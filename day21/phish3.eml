@@ -1,0 +1,45 @@
+Return-Path: <bounce@bulkmail-q7.example>
+From: "HR Payroll" <hr@invoice-portal-update.example>
+Reply-To: hr-help@freemail-box.example
+To: ravi.k@acme.example
+Subject: Action required: salary revision letter - verify today
+Date: Tue, 27 Oct 2026 09:02:11 +0000
+Message-ID: <91ab@bulkmail-q7.example>
+Authentication-Results: mx.acme.example; spf=softfail
+ smtp.mailfrom=bulkmail-q7.example; dkim=none; dmarc=fail
+ header.from=invoice-portal-update.example
+Received: from relay.bulkmail-q7.example (unknown [203.0.113.77]) by
+ mx.acme.example with ESMTP; Tue, 27 Oct 2026 09:02:15 +0000
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============3855646952659390648=="
+
+--===============3855646952659390648==
+Content-Type: multipart/alternative;
+ boundary="===============3855310942228848903=="
+
+--===============3855310942228848903==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please open the attached letter immediately.
+
+--===============3855310942228848903==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Your revised salary letter is attached. <a href=3D"http://invo=
+ice-portal-update.example/hr/login.php?u=3Dravi">https://hr.acme.example/lett=
+ers</a></p></body></html>
+
+--===============3855310942228848903==--
+
+--===============3855646952659390648==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Salary_Revision.pdf.scr"
+MIME-Version: 1.0
+
+TVotRkFLRS1TQU1QTEUtcHJvamVjdDMtaGFybWxlc3M=
+
+--===============3855646952659390648==--

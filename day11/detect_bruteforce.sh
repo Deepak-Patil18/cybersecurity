@@ -1,4 +1,5 @@
 #!/bin/bash
+# Counts failed SSH logins by source IP and flags bursts above a threshold.
 # Usage: ./detect_bruteforce.sh auth_sample.log [threshold]
 LOG="${1:-auth_sample.log}"
 THRESHOLD="${2:-5}"

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Creates queue.csv (12 alerts) and ti_shift.csv (threat intel and allowlist) for the SOC shift simulation."""
+# Usage: python3 make_shift.py
 import csv
 alerts = [
  ("Q-01","09:01","SIEM","Failed logons burst","WIN-SRV02","svc_scan","6 failed logons from 10.0.0.15 over 2 minutes, then no success"),
