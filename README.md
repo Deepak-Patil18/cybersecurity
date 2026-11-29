@@ -24,7 +24,7 @@ Hands-on work from a 30-day cybersecurity bootcamp. All data is fictional.
 | day18 | MALWARE_REPORT_5001.md | entropy.py, extract_iocs.sh, make_sample.py, make_variant.py, sample.yar | 9 |
 | day19 | INCIDENT_REPORT_6001.md, chain_of_custody.md | make_ir_case.sh, triage_collect.sh | 29 |
 | day20 | DETECTION_NOTES.md, translations.md | make_events.py, make_rules.sh, mini_siem.py, rules/brute_force.yml, rules/encoded_powershell.yml, rules/log_cleared.yml, rules/new_admin.yml, rules/rdp_logon.yml, rules/service_programdata.yml, rules/whoami.yml | 13 |
-| day21 | INCIDENT_REPORT_5001.md, README.md, briefing_notes.md, endpoint_findings.md, malware_findings.md, mapping.md, network_findings.md, timeline.md | dropper3.yar, local3.rules, rules3/domain_discovery.yml, rules3/encoded_powershell.yml, rules3/explicit_creds.yml, rules3/office_scr.yml, rules3/staging.yml, rules3/task_appdata.yml | 16 |
+| day21 | INCIDENT_REPORT_5001.md, README.md, briefing_notes.md, endpoint_findings.md, malware_findings.md, mapping.md, network_findings.md, timeline.md | analyze_eml.py, dropper3.yar, entropy.py, extract_iocs.sh, local3.rules, make_project3.py, mini_siem.py, rules3/domain_discovery.yml, rules3/encoded_powershell.yml, rules3/explicit_creds.yml, rules3/office_scr.yml, rules3/staging.yml, rules3/task_appdata.yml | 26 |
 | day22 | VULN_REPORT.md | cvss_calc.py, make_scan.py, prioritize.py | 5 |
 | day23 | CLOUD_REPORT_7001.md | cloud_detect.py, make_cloudtrail.py | 4 |
 | day24 | HARDENING_REPORT.md | apply_fixes.sh, hardening_audit.py, make_configs.sh | 28 |
@@ -32,7 +32,8 @@ Hands-on work from a 30-day cybersecurity bootcamp. All data is fictional.
 | day26 | PLAYBOOK_DOC.md | make_soar_data.py, playbook.py, playbook_vip.py | 6 |
 | day27 | linkedin_text.md, resume_bullets.md | make_portfolio_readme.sh | 3 |
 | day28 | escalations.md, reflection.md, shift_handover.md, triage_notes.md | make_shift.py, score_triage.py | 9 |
-| day29 | mock_notes.md | — | 1 |
+| day29 | mock_notes.md | — | 2 |
+| day30 | final_reflection.md, plan_90_days.md, skills_inventory.md | — | 3 |
 
 ## Skills shown
 Networking, operating systems, SIEM, detection engineering, incident response, threat hunting, and vulnerability prioritization.
