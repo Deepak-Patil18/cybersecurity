@@ -1,0 +1,12 @@
+indicator,type,verdict,source,note
+198.51.100.99,ip,malicious,internal-IR,C2 server from Ticket 5001
+203.0.113.45,ip,malicious,internal-IR,Brute-force source seen in Tickets 1042 and 3001
+invoice-portal-update.example,domain,malicious,internal-IR,Phishing domain from Ticket 5001
+tunnel-c2.example,domain,malicious,internal-IR,Domain used for DNS tunneling in the Day 16 lab
+d16c047a1f5e1c0084aef3782f73c5ecfe370e4a5f883654582857295ab20d39,sha256,malicious,internal-IR,Dropper hash from the Day 13 case
+10.0.0.15,ip,benign,allowlist,Approved internal vulnerability scanner
+jenkins-agent.exe,process,benign,allowlist,"Build automation, runs encoded PowerShell nightly (approved)"
+news.example,domain,benign,allowlist,Popular news site
+trusted-supplier.example,domain,benign,allowlist,Known supplier with clean history
+198.51.100.10,ip,benign,allowlist,Our own office egress IP
+CHG-2231,change,benign,change-mgmt,Approved: helpdesk adds temporary admin on WS-044

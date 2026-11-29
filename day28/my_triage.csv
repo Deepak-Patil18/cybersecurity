@@ -1,0 +1,13 @@
+id,verdict,priority
+Q-01,FP,P4
+Q-02,TP,P2
+Q-03,FP,P4
+Q-04,TP,P1
+Q-05,TP,P1
+Q-06,FP,P4
+Q-07,TP,P3
+Q-08,MORE,P2
+Q-09,FP,P4
+Q-10,TP,P2
+Q-11,TP,P1
+Q-12,FP,P4
