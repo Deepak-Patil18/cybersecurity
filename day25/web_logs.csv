@@ -1,0 +1,688 @@
+time_seconds,host,domain,user_agent,bytes_out
+28801,WS-031,updates.vendor.example,VendorUpdater/4.2,300
+28802,WS-011,updates.vendor.example,VendorUpdater/4.2,300
+28803,WS-010,updates.vendor.example,VendorUpdater/4.2,300
+28803,WS-012,updates.vendor.example,VendorUpdater/4.2,300
+28803,WS-020,updates.vendor.example,VendorUpdater/4.2,300
+28803,WS-022,updates.vendor.example,VendorUpdater/4.2,300
+28811,WS-031,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4504
+29036,WS-031,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),949
+29073,WS-020,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4501
+29127,WS-011,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),511
+29240,WS-031,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1976
+29282,WS-031,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3143
+29327,WS-022,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4148
+29435,WS-011,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2910
+29622,WS-031,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4043
+29712,WS-020,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1600
+29805,WS-010,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2696
+29815,WS-031,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1896
+29834,WS-022,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1006
+29852,WS-031,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4170
+30040,WS-012,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3905
+30202,WS-031,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3533
+30206,WS-011,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3627
+30388,WS-012,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2524
+30432,WS-020,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4385
+30458,WS-011,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1600
+30458,WS-031,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4059
+30470,WS-020,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3984
+30472,WS-012,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4620
+30486,WS-022,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1352
+30489,WS-011,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4642
+30521,WS-012,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2684
+30605,WS-020,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),889
+30636,WS-011,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1557
+30666,WS-022,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1389
+30740,WS-022,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),840
+30852,WS-011,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3725
+30913,WS-010,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4293
+30920,WS-010,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4455
+30974,WS-031,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3126
+31042,WS-011,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2607
+31058,WS-022,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),563
+31075,WS-010,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4826
+31277,WS-031,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),391
+31403,WS-031,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1813
+31425,WS-011,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2389
+31447,WS-012,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1373
+31455,WS-010,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1609
+31457,WS-031,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2740
+31544,WS-022,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3361
+31657,WS-012,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2172
+31803,WS-010,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3271
+31873,WS-011,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),379
+31928,WS-010,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3286
+31976,WS-031,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),744
+32215,WS-010,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),990
+32239,WS-012,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4875
+32401,WS-010,updates.vendor.example,VendorUpdater/4.2,300
+32401,WS-012,updates.vendor.example,VendorUpdater/4.2,300
+32401,WS-020,updates.vendor.example,VendorUpdater/4.2,300
+32402,WS-022,updates.vendor.example,VendorUpdater/4.2,300
+32402,WS-031,updates.vendor.example,VendorUpdater/4.2,300
+32403,WS-011,updates.vendor.example,VendorUpdater/4.2,300
+32585,WS-010,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),893
+32638,WS-020,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1727
+32691,WS-022,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4675
+32715,WS-022,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1822
+32756,WS-011,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1017
+32923,WS-012,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2793
+33079,WS-011,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3435
+33120,WS-031,cdn-metrics-sync.example,python-requests/2.31,307
+33179,WS-031,cdn-metrics-sync.example,python-requests/2.31,304
+33223,WS-012,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4561
+33241,WS-031,cdn-metrics-sync.example,python-requests/2.31,323
+33269,WS-022,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3251
+33275,WS-012,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4155
+33299,WS-031,cdn-metrics-sync.example,python-requests/2.31,321
+33303,WS-020,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2490
+33306,WS-022,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),530
+33357,WS-031,cdn-metrics-sync.example,python-requests/2.31,323
+33372,WS-011,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3720
+33410,WS-031,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3357
+33419,WS-031,cdn-metrics-sync.example,python-requests/2.31,319
+33476,WS-031,cdn-metrics-sync.example,python-requests/2.31,319
+33491,WS-012,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1308
+33538,WS-031,cdn-metrics-sync.example,python-requests/2.31,333
+33580,WS-010,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),328
+33601,WS-031,cdn-metrics-sync.example,python-requests/2.31,325
+33659,WS-031,cdn-metrics-sync.example,python-requests/2.31,328
+33686,WS-010,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),964
+33722,WS-031,cdn-metrics-sync.example,python-requests/2.31,326
+33742,WS-012,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),313
+33766,WS-031,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2757
+33783,WS-031,cdn-metrics-sync.example,python-requests/2.31,313
+33802,WS-011,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1088
+33826,WS-012,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2472
+33846,WS-031,cdn-metrics-sync.example,python-requests/2.31,308
+33866,WS-010,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2008
+33909,WS-031,cdn-metrics-sync.example,python-requests/2.31,321
+33910,WS-011,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1131
+33927,WS-012,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),861
+33933,WS-010,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3549
+33967,WS-031,cdn-metrics-sync.example,python-requests/2.31,323
+34030,WS-031,cdn-metrics-sync.example,python-requests/2.31,300
+34089,WS-031,cdn-metrics-sync.example,python-requests/2.31,322
+34150,WS-031,cdn-metrics-sync.example,python-requests/2.31,334
+34206,WS-031,cdn-metrics-sync.example,python-requests/2.31,333
+34263,WS-031,cdn-metrics-sync.example,python-requests/2.31,307
+34327,WS-031,cdn-metrics-sync.example,python-requests/2.31,313
+34383,WS-031,cdn-metrics-sync.example,python-requests/2.31,325
+34418,WS-011,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2172
+34421,WS-022,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1032
+34440,WS-031,cdn-metrics-sync.example,python-requests/2.31,339
+34496,WS-031,cdn-metrics-sync.example,python-requests/2.31,323
+34518,WS-011,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4224
+34556,WS-031,cdn-metrics-sync.example,python-requests/2.31,330
+34605,WS-031,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1362
+34613,WS-031,cdn-metrics-sync.example,python-requests/2.31,304
+34615,WS-022,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3324
+34675,WS-031,cdn-metrics-sync.example,python-requests/2.31,334
+34732,WS-031,cdn-metrics-sync.example,python-requests/2.31,339
+34750,WS-012,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1036
+34794,WS-031,cdn-metrics-sync.example,python-requests/2.31,338
+34851,WS-031,cdn-metrics-sync.example,python-requests/2.31,312
+34886,WS-010,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4817
+34913,WS-031,cdn-metrics-sync.example,python-requests/2.31,336
+34973,WS-022,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3502
+34974,WS-011,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4402
+34975,WS-031,cdn-metrics-sync.example,python-requests/2.31,314
+35037,WS-031,cdn-metrics-sync.example,python-requests/2.31,322
+35063,WS-022,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3013
+35097,WS-031,cdn-metrics-sync.example,python-requests/2.31,334
+35159,WS-031,cdn-metrics-sync.example,python-requests/2.31,327
+35208,WS-012,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1121
+35219,WS-031,cdn-metrics-sync.example,python-requests/2.31,333
+35219,WS-031,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),457
+35271,WS-031,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4359
+35275,WS-031,cdn-metrics-sync.example,python-requests/2.31,314
+35277,WS-031,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3174
+35333,WS-022,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1620
+35335,WS-031,cdn-metrics-sync.example,python-requests/2.31,315
+35395,WS-031,cdn-metrics-sync.example,python-requests/2.31,326
+35448,WS-022,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3222
+35453,WS-031,cdn-metrics-sync.example,python-requests/2.31,336
+35478,WS-011,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2039
+35515,WS-031,cdn-metrics-sync.example,python-requests/2.31,303
+35567,WS-031,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1384
+35574,WS-031,cdn-metrics-sync.example,python-requests/2.31,318
+35614,WS-010,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1004
+35637,WS-031,cdn-metrics-sync.example,python-requests/2.31,315
+35680,WS-031,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2426
+35696,WS-031,cdn-metrics-sync.example,python-requests/2.31,329
+35756,WS-031,cdn-metrics-sync.example,python-requests/2.31,300
+35785,WS-012,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2098
+35797,WS-010,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4806
+35813,WS-031,cdn-metrics-sync.example,python-requests/2.31,320
+35824,WS-020,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2017
+35858,WS-022,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),480
+35871,WS-031,cdn-metrics-sync.example,python-requests/2.31,321
+35920,WS-031,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4687
+35933,WS-031,cdn-metrics-sync.example,python-requests/2.31,302
+35990,WS-031,cdn-metrics-sync.example,python-requests/2.31,320
+36000,WS-011,updates.vendor.example,VendorUpdater/4.2,300
+36001,WS-012,updates.vendor.example,VendorUpdater/4.2,300
+36001,WS-031,updates.vendor.example,VendorUpdater/4.2,300
+36002,WS-020,updates.vendor.example,VendorUpdater/4.2,300
+36002,WS-022,updates.vendor.example,VendorUpdater/4.2,300
+36003,WS-010,updates.vendor.example,VendorUpdater/4.2,300
+36054,WS-031,cdn-metrics-sync.example,python-requests/2.31,334
+36116,WS-031,cdn-metrics-sync.example,python-requests/2.31,309
+36178,WS-031,cdn-metrics-sync.example,python-requests/2.31,329
+36180,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),340
+36219,WS-012,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2240
+36229,WS-011,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4063
+36231,WS-011,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4657
+36242,WS-031,cdn-metrics-sync.example,python-requests/2.31,335
+36265,WS-012,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),557
+36305,WS-031,cdn-metrics-sync.example,python-requests/2.31,320
+36344,WS-011,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2990
+36364,WS-031,cdn-metrics-sync.example,python-requests/2.31,332
+36377,WS-011,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),857
+36423,WS-031,cdn-metrics-sync.example,python-requests/2.31,314
+36441,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),253
+36487,WS-031,cdn-metrics-sync.example,python-requests/2.31,317
+36534,WS-022,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1605
+36541,WS-011,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3106
+36544,WS-031,cdn-metrics-sync.example,python-requests/2.31,319
+36608,WS-031,cdn-metrics-sync.example,python-requests/2.31,320
+36636,WS-020,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3177
+36661,WS-020,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4594
+36668,WS-031,cdn-metrics-sync.example,python-requests/2.31,327
+36728,WS-031,cdn-metrics-sync.example,python-requests/2.31,326
+36787,WS-031,cdn-metrics-sync.example,python-requests/2.31,303
+36842,WS-010,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),434
+36847,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),260
+36847,WS-031,cdn-metrics-sync.example,python-requests/2.31,313
+36873,WS-031,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2588
+36910,WS-031,cdn-metrics-sync.example,python-requests/2.31,301
+36966,WS-031,cdn-metrics-sync.example,python-requests/2.31,315
+36973,WS-010,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2116
+37022,WS-031,cdn-metrics-sync.example,python-requests/2.31,333
+37081,WS-031,cdn-metrics-sync.example,python-requests/2.31,334
+37119,WS-010,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),965
+37136,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),354
+37142,WS-031,cdn-metrics-sync.example,python-requests/2.31,326
+37158,WS-022,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1872
+37168,WS-020,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1687
+37202,WS-031,cdn-metrics-sync.example,python-requests/2.31,340
+37259,WS-031,cdn-metrics-sync.example,python-requests/2.31,331
+37317,WS-031,cdn-metrics-sync.example,python-requests/2.31,325
+37349,WS-010,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3423
+37370,WS-020,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4932
+37377,WS-031,cdn-metrics-sync.example,python-requests/2.31,337
+37433,WS-031,cdn-metrics-sync.example,python-requests/2.31,314
+37492,WS-031,cdn-metrics-sync.example,python-requests/2.31,300
+37534,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),330
+37548,WS-031,cdn-metrics-sync.example,python-requests/2.31,340
+37550,WS-012,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4707
+37599,WS-011,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),405
+37609,WS-031,cdn-metrics-sync.example,python-requests/2.31,301
+37624,WS-011,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1540
+37670,WS-031,cdn-metrics-sync.example,python-requests/2.31,326
+37686,WS-020,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2566
+37734,WS-031,cdn-metrics-sync.example,python-requests/2.31,316
+37795,WS-031,cdn-metrics-sync.example,python-requests/2.31,336
+37811,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),260
+37858,WS-011,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2151
+37859,WS-031,cdn-metrics-sync.example,python-requests/2.31,340
+37885,WS-022,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3140
+37910,WS-031,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1548
+37914,WS-010,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),847
+37919,WS-031,cdn-metrics-sync.example,python-requests/2.31,325
+37979,WS-031,cdn-metrics-sync.example,python-requests/2.31,333
+38037,WS-031,cdn-metrics-sync.example,python-requests/2.31,313
+38057,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),371
+38075,WS-022,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),470
+38097,WS-031,cdn-metrics-sync.example,python-requests/2.31,317
+38159,WS-031,cdn-metrics-sync.example,python-requests/2.31,339
+38184,WS-011,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4957
+38223,WS-031,cdn-metrics-sync.example,python-requests/2.31,321
+38245,WS-012,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1813
+38280,WS-031,cdn-metrics-sync.example,python-requests/2.31,311
+38289,WS-020,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3106
+38342,WS-031,cdn-metrics-sync.example,python-requests/2.31,311
+38343,WS-020,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),760
+38366,WS-022,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2890
+38382,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),293
+38394,WS-020,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1932
+38400,WS-031,cdn-metrics-sync.example,python-requests/2.31,302
+38402,WS-022,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3228
+38456,WS-031,cdn-metrics-sync.example,python-requests/2.31,320
+38518,WS-031,cdn-metrics-sync.example,python-requests/2.31,330
+38530,WS-012,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4817
+38575,WS-031,cdn-metrics-sync.example,python-requests/2.31,330
+38634,WS-031,cdn-metrics-sync.example,python-requests/2.31,315
+38693,WS-031,cdn-metrics-sync.example,python-requests/2.31,331
+38706,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),285
+38733,WS-020,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4380
+38749,WS-031,cdn-metrics-sync.example,python-requests/2.31,334
+38808,WS-031,cdn-metrics-sync.example,python-requests/2.31,337
+38820,WS-022,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),679
+38846,WS-020,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2972
+38849,WS-020,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3365
+38857,WS-022,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4644
+38864,WS-031,cdn-metrics-sync.example,python-requests/2.31,305
+38925,WS-031,cdn-metrics-sync.example,python-requests/2.31,336
+38934,WS-022,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4066
+38951,WS-010,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3213
+38989,WS-031,cdn-metrics-sync.example,python-requests/2.31,304
+39053,WS-031,cdn-metrics-sync.example,python-requests/2.31,308
+39087,WS-011,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),461
+39100,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),279
+39116,WS-031,cdn-metrics-sync.example,python-requests/2.31,308
+39159,WS-012,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2254
+39173,WS-031,cdn-metrics-sync.example,python-requests/2.31,325
+39234,WS-031,cdn-metrics-sync.example,python-requests/2.31,338
+39294,WS-031,cdn-metrics-sync.example,python-requests/2.31,320
+39340,WS-022,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4376
+39349,WS-020,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1282
+39351,WS-031,cdn-metrics-sync.example,python-requests/2.31,301
+39359,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),262
+39413,WS-031,cdn-metrics-sync.example,python-requests/2.31,317
+39414,WS-022,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4953
+39422,WS-011,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3203
+39475,WS-031,cdn-metrics-sync.example,python-requests/2.31,311
+39499,WS-012,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2610
+39503,WS-012,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3512
+39519,WS-010,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),467
+39531,WS-031,cdn-metrics-sync.example,python-requests/2.31,317
+39579,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),317
+39595,WS-031,cdn-metrics-sync.example,python-requests/2.31,332
+39600,WS-012,updates.vendor.example,VendorUpdater/4.2,300
+39602,WS-010,updates.vendor.example,VendorUpdater/4.2,300
+39602,WS-011,updates.vendor.example,VendorUpdater/4.2,300
+39602,WS-020,updates.vendor.example,VendorUpdater/4.2,300
+39602,WS-022,updates.vendor.example,VendorUpdater/4.2,300
+39602,WS-031,updates.vendor.example,VendorUpdater/4.2,300
+39658,WS-031,cdn-metrics-sync.example,python-requests/2.31,328
+39720,WS-031,cdn-metrics-sync.example,python-requests/2.31,333
+39763,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),368
+39784,WS-031,cdn-metrics-sync.example,python-requests/2.31,314
+39826,WS-020,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),247
+39845,WS-031,cdn-metrics-sync.example,python-requests/2.31,333
+39904,WS-031,cdn-metrics-sync.example,python-requests/2.31,319
+39962,WS-031,cdn-metrics-sync.example,python-requests/2.31,314
+40021,WS-031,cdn-metrics-sync.example,python-requests/2.31,326
+40052,WS-022,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2227
+40082,WS-031,cdn-metrics-sync.example,python-requests/2.31,322
+40143,WS-031,cdn-metrics-sync.example,python-requests/2.31,313
+40164,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),323
+40169,WS-031,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),579
+40191,WS-012,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3113
+40203,WS-012,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2685
+40203,WS-031,cdn-metrics-sync.example,python-requests/2.31,336
+40225,WS-012,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4646
+40238,WS-020,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),798
+40266,WS-031,cdn-metrics-sync.example,python-requests/2.31,318
+40354,WS-010,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2320
+40384,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),265
+40492,WS-010,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2398
+40658,WS-010,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3138
+40712,WS-020,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2675
+40722,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),384
+40806,WS-011,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1809
+40807,WS-022,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4951
+40814,WS-012,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3016
+40972,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),333
+41081,WS-010,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1306
+41171,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),330
+41200,WS-031,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3245
+41212,WS-010,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1518
+41322,WS-020,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2890
+41416,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),380
+41512,WS-022,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1886
+41542,WS-012,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2412
+41552,WS-020,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2416
+41661,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),309
+41679,WS-011,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1375
+41719,WS-010,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2784
+41757,WS-012,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),353
+41920,WS-010,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4140
+42061,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),282
+42094,WS-011,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),820
+42211,WS-012,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4447
+42290,WS-031,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4902
+42308,WS-020,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4021
+42335,WS-011,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),322
+42351,WS-011,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),404
+42389,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),267
+42425,WS-020,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3803
+42507,WS-011,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2429
+42609,WS-010,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4881
+42616,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),280
+42687,WS-022,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),461
+42724,WS-012,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2821
+42845,WS-020,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2220
+42956,WS-031,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3978
+42998,WS-031,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2839
+43011,WS-010,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1603
+43022,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),258
+43069,WS-011,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),637
+43109,WS-031,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),952
+43183,WS-010,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3263
+43193,WS-010,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4920
+43200,WS-010,updates.vendor.example,VendorUpdater/4.2,300
+43200,WS-011,updates.vendor.example,VendorUpdater/4.2,300
+43200,WS-020,updates.vendor.example,VendorUpdater/4.2,300
+43200,WS-031,updates.vendor.example,VendorUpdater/4.2,300
+43202,WS-012,updates.vendor.example,VendorUpdater/4.2,300
+43202,WS-022,updates.vendor.example,VendorUpdater/4.2,300
+43216,WS-020,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1878
+43333,WS-011,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3819
+43365,WS-012,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2207
+43370,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),288
+43683,WS-011,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),546
+43691,WS-022,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2223
+43718,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),344
+43797,WS-011,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2522
+43843,WS-010,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),331
+43932,WS-031,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2325
+44029,WS-020,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3980
+44127,WS-031,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4161
+44130,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),392
+44145,WS-011,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3719
+44287,WS-010,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3886
+44365,WS-012,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2627
+44384,WS-022,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1931
+44506,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),302
+44552,WS-031,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1450
+44654,WS-031,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4148
+44704,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),350
+44704,WS-012,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3424
+45021,WS-020,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4636
+45058,WS-031,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3382
+45061,WS-012,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1102
+45117,WS-020,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3436
+45118,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),291
+45163,WS-020,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4339
+45178,WS-031,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4133
+45199,WS-022,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),810
+45300,WS-031,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3541
+45427,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),368
+45608,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),300
+45872,WS-011,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3445
+45939,WS-011,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4675
+45970,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),267
+46024,WS-011,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),478
+46081,WS-031,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4575
+46133,WS-011,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3273
+46245,WS-022,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1992
+46361,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),297
+46559,WS-010,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2809
+46593,WS-020,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3554
+46613,WS-022,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),733
+46659,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),262
+46667,WS-022,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1998
+46695,WS-011,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4510
+46744,WS-010,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1494
+46759,WS-011,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3725
+46800,WS-011,updates.vendor.example,VendorUpdater/4.2,300
+46800,WS-022,updates.vendor.example,VendorUpdater/4.2,300
+46800,WS-031,updates.vendor.example,VendorUpdater/4.2,300
+46802,WS-010,updates.vendor.example,VendorUpdater/4.2,300
+46802,WS-012,updates.vendor.example,VendorUpdater/4.2,300
+46803,WS-020,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3014
+46803,WS-020,updates.vendor.example,VendorUpdater/4.2,300
+46862,WS-012,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1402
+46911,WS-010,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),523
+46993,WS-031,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2606
+47048,WS-011,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3352
+47050,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),358
+47167,WS-012,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2676
+47313,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),258
+47367,WS-031,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),213
+47518,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),328
+47550,WS-012,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2025
+47595,WS-010,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1373
+47707,WS-012,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3222
+47709,WS-031,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),617
+47711,WS-020,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2304
+47871,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),281
+47906,WS-031,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),936
+47987,WS-022,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4854
+48018,WS-020,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3696
+48108,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),363
+48108,WS-022,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2643
+48163,WS-022,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4075
+48266,WS-031,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3240
+48316,WS-020,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3154
+48369,WS-010,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2771
+48434,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),251
+48530,WS-031,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3380
+48615,WS-031,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4764
+48707,WS-020,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1895
+48757,WS-012,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1701
+48791,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),250
+48808,WS-031,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2127
+48844,WS-031,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4543
+48867,WS-012,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1319
+48915,WS-010,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3149
+48939,WS-011,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4324
+49076,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),349
+49232,WS-020,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1616
+49265,WS-022,files-update-center.example,curl/7.81.0,2000
+49286,WS-012,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1284
+49291,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),345
+49304,WS-011,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1034
+49367,WS-010,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4641
+49376,WS-020,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2531
+49402,WS-011,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1909
+49418,WS-022,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),606
+49488,WS-012,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4807
+49512,WS-011,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4541
+49586,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),270
+49649,WS-012,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4373
+49885,WS-020,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4186
+49941,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),288
+49996,WS-020,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3764
+49996,WS-022,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),233
+50194,WS-010,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1560
+50328,WS-012,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),713
+50335,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),313
+50390,WS-020,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3678
+50400,WS-020,2762c66f1e4f9eb646f88a97348597685dc1eb9c97da.tunnel-c2.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),120
+50400,WS-031,updates.vendor.example,VendorUpdater/4.2,300
+50401,WS-010,updates.vendor.example,VendorUpdater/4.2,300
+50402,WS-022,updates.vendor.example,VendorUpdater/4.2,300
+50403,WS-011,updates.vendor.example,VendorUpdater/4.2,300
+50403,WS-012,updates.vendor.example,VendorUpdater/4.2,300
+50403,WS-020,updates.vendor.example,VendorUpdater/4.2,300
+50407,WS-020,6a4ba3bafa971f6c788abe87f2190b8016876f88d119.tunnel-c2.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),120
+50414,WS-020,3a70fdf5fa42ce1a9c33348669d91215615e21519215.tunnel-c2.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),120
+50421,WS-020,954158719cbc810ae7d231a4bfd6179be04d57bc1487.tunnel-c2.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),120
+50427,WS-031,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3499
+50428,WS-020,a60806eeca8377ba2db793489eb08f4e68daeb0f109c.tunnel-c2.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),120
+50435,WS-020,398fac5d9031f74c7060cb60a0c5286cc89cf72b490f.tunnel-c2.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),120
+50442,WS-020,01c5ddcab33a48cac66a90530f6bdb80e901c6da5aad.tunnel-c2.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),120
+50449,WS-020,70154a601bc3724d9884745e442f8f7a17ba8f9ba432.tunnel-c2.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),120
+50521,WS-012,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3835
+50593,WS-022,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4128
+50602,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),351
+50604,WS-031,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),725
+50698,WS-012,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1233
+50737,WS-012,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1693
+50751,WS-031,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2970
+50797,WS-022,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1965
+50836,WS-031,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),274
+50884,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),382
+51050,WS-012,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1792
+51074,WS-020,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1433
+51085,WS-012,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),914
+51198,WS-010,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),666
+51206,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),327
+51389,WS-011,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4097
+51421,WS-011,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4669
+51449,WS-011,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1524
+51478,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),313
+51612,WS-031,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2772
+51740,WS-012,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),469
+51767,WS-010,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1265
+51839,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),279
+51923,WS-011,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4281
+51953,WS-022,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4505
+52005,WS-031,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4107
+52150,WS-010,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3093
+52169,WS-031,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1448
+52213,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),294
+52365,WS-031,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3413
+52374,WS-010,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),604
+52376,WS-011,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1883
+52572,WS-010,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4264
+52619,WS-020,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3359
+52631,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),291
+52672,WS-020,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2083
+52718,WS-022,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1147
+52729,WS-012,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1707
+52737,WS-010,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2277
+52739,WS-022,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1499
+52794,WS-012,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),458
+52828,WS-011,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2385
+52853,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),317
+52870,WS-012,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4225
+52969,WS-012,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3022
+53019,WS-011,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1414
+53066,WS-031,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2397
+53093,WS-022,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),573
+53174,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),370
+53369,WS-020,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),858
+53412,WS-012,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1015
+53437,WS-031,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3830
+53503,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),252
+53754,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),256
+53762,WS-031,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),299
+53838,WS-031,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3289
+53840,WS-031,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2417
+53866,WS-011,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1283
+53879,WS-012,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4146
+53977,WS-012,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2335
+54000,WS-020,updates.vendor.example,VendorUpdater/4.2,300
+54001,WS-011,updates.vendor.example,VendorUpdater/4.2,300
+54001,WS-012,updates.vendor.example,VendorUpdater/4.2,300
+54002,WS-010,updates.vendor.example,VendorUpdater/4.2,300
+54002,WS-022,updates.vendor.example,VendorUpdater/4.2,300
+54002,WS-031,updates.vendor.example,VendorUpdater/4.2,300
+54070,WS-011,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3683
+54166,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),257
+54168,WS-022,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4447
+54197,WS-020,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2844
+54242,WS-012,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2236
+54247,WS-031,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4420
+54254,WS-020,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),823
+54383,WS-012,assets-delivery-net.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),252
+54456,WS-011,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1394
+54710,WS-012,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1785
+54752,WS-022,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1715
+54840,WS-022,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),630
+54846,WS-022,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2248
+54993,WS-011,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4834
+55190,WS-012,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4513
+55240,WS-010,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),768
+55455,WS-011,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3736
+55476,WS-020,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1765
+55557,WS-012,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),670
+55748,WS-022,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1555
+55811,WS-020,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1005
+55852,WS-020,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3505
+55958,WS-031,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1946
+56065,WS-031,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),492
+56070,WS-010,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2142
+56110,WS-022,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2054
+56145,WS-010,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),429
+56221,WS-031,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2547
+56271,WS-022,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1052
+56344,WS-012,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3828
+56387,WS-031,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4199
+56482,WS-011,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2772
+56527,WS-011,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2851
+56542,WS-011,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4343
+56592,WS-010,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1219
+56601,WS-010,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3861
+56643,WS-011,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2393
+56714,WS-011,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3851
+56983,WS-011,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1281
+57033,WS-022,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3358
+57037,WS-020,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2440
+57042,WS-020,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4563
+57112,WS-022,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4134
+57228,WS-012,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),792
+57247,WS-031,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1884
+57344,WS-010,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4334
+57578,WS-022,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),962
+57600,WS-012,updates.vendor.example,VendorUpdater/4.2,300
+57600,WS-020,updates.vendor.example,VendorUpdater/4.2,300
+57600,WS-031,updates.vendor.example,VendorUpdater/4.2,300
+57601,WS-010,updates.vendor.example,VendorUpdater/4.2,300
+57601,WS-011,updates.vendor.example,VendorUpdater/4.2,300
+57601,WS-022,updates.vendor.example,VendorUpdater/4.2,300
+57651,WS-011,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2485
+57717,WS-022,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1222
+57736,WS-011,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2546
+57777,WS-020,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3026
+57822,WS-031,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),605
+58044,WS-031,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4431
+58138,WS-012,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3486
+58161,WS-011,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2010
+58177,WS-010,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3107
+58418,WS-010,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2688
+58506,WS-031,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2741
+58716,WS-022,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1367
+58765,WS-010,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4115
+58783,WS-010,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3656
+58870,WS-022,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3588
+58938,WS-020,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2065
+58968,WS-020,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1759
+58995,WS-010,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),776
+59014,WS-010,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2570
+59143,WS-031,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3032
+59309,WS-020,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2025
+59384,WS-022,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),367
+59498,WS-011,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2577
+59597,WS-031,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3050
+59680,WS-011,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4995
+59708,WS-020,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3498
+59761,WS-012,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),779
+59835,WS-010,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2294
+59987,WS-022,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3446
+60146,WS-011,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1848
+60288,WS-020,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3271
+60385,WS-022,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3532
+60436,WS-010,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),671
+60462,WS-020,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2426
+60534,WS-020,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2826
+60563,WS-011,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1214
+60697,WS-011,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2094
+60829,WS-022,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3064
+60875,WS-020,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3846
+60880,WS-011,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4895
+60986,WS-012,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4911
+61055,WS-022,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2194
+61118,WS-011,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2247
+61200,WS-011,updates.vendor.example,VendorUpdater/4.2,300
+61201,WS-020,updates.vendor.example,VendorUpdater/4.2,300
+61201,WS-031,updates.vendor.example,VendorUpdater/4.2,300
+61202,WS-012,updates.vendor.example,VendorUpdater/4.2,300
+61202,WS-022,updates.vendor.example,VendorUpdater/4.2,300
+61203,WS-010,updates.vendor.example,VendorUpdater/4.2,300
+61231,WS-010,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1586
+61263,WS-012,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2208
+61366,WS-022,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4508
+61431,WS-011,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3957
+61433,WS-020,video.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3733
+61658,WS-022,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1892
+61669,WS-011,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2504
+61713,WS-010,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2359
+61740,WS-011,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1007
+61763,WS-031,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4848
+61811,WS-010,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2364
+61872,WS-022,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3682
+61886,WS-022,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1374
+61893,WS-022,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4202
+61946,WS-022,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),774
+62468,WS-010,shop.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),4497
+62546,WS-010,docs.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1241
+62576,WS-010,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),2331
+62610,WS-010,wiki.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),216
+62944,WS-020,mail.company.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),3686
+62946,WS-010,news.example,Mozilla/5.0 (Windows NT 10.0; Win64; x64),1264
