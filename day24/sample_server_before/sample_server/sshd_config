@@ -1,0 +1,7 @@
+Port 22
+PermitRootLogin yes
+PasswordAuthentication yes
+PermitEmptyPasswords no
+MaxAuthTries 6
+X11Forwarding yes
+ClientAliveInterval 0

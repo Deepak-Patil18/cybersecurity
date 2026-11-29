@@ -1,0 +1,4 @@
+tcp   LISTEN 0.0.0.0:22     sshd
+tcp   LISTEN 0.0.0.0:23     telnetd
+tcp   LISTEN 0.0.0.0:80     apache2
+tcp   LISTEN 127.0.0.1:3306 mysqld
